@@ -1,0 +1,6 @@
+@KhaledTasks.Api_HostAddress = http://localhost:5078
+
+GET {{KhaledTasks.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
